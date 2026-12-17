@@ -1,0 +1,9 @@
+name: Giffy
+description: GIFs and WebM clips without audio, with slideshows and optional GIF file organization. English and French.
+version: 1.0.0-rc.2
+url: https://github.com/NewLouwa/Giffy
+ui:
+  javascript:
+    - split.js
+  css:
+    - split.css

@@ -1,0 +1,34 @@
+name: Prepare release
+on:
+  workflow_dispatch:
+    inputs:
+      version:
+        description: Exact manifest version for a draft release
+        required: true
+        type: string
+permissions:
+  contents: read
+jobs:
+  draft:
+    if: github.ref == 'refs/heads/main' && github.repository == 'NewLouwa/Giffy'
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - run: node --test test.cjs
+      - run: python3 scripts/package.py
+      - name: Check version and create draft only
+        env:
+          GH_TOKEN: ${{ github.token }}
+          VERSION: ${{ inputs.version }}
+        run: |
+          grep -Fx "version: $VERSION" giffy.yml
+          cd dist
+          sha256sum -c *.sha256
+          gh release create "v$VERSION" --repo "$GITHUB_REPOSITORY" --draft --target "$GITHUB_SHA" --title "Giffy $VERSION" --notes-file ../CHANGELOG.md *.zip *.sha256

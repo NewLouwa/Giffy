@@ -1,0 +1,22 @@
+name: Tests
+on: [push, pull_request, workflow_dispatch]
+permissions:
+  contents: read
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - run: node --test test.cjs
+      - run: python3 scripts/package.py
+      - run: cd dist && sha256sum -c *.sha256
+      - uses: actions/upload-artifact@v4
+        with:
+          name: giffy-package
+          path: dist/
+          retention-days: 7

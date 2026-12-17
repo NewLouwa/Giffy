@@ -1,0 +1,22 @@
+name: Bug report
+description: Report a reproducible Giffy problem using synthetic data.
+body:
+  - type: input
+    id: versions
+    attributes:
+      label: Stash, Giffy, browser and OS versions
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: Reproduction steps and expected result
+      description: Use synthetic data only. Omit real media, credentials, paths and private URLs.
+    validations:
+      required: true
+  - type: textarea
+    id: result
+    attributes:
+      label: Actual result and other active plugins
+    validations:
+      required: true

@@ -1,0 +1,10 @@
+name: Feature request
+description: Suggest a change to Giffy.
+body:
+  - type: textarea
+    id: feature
+    attributes:
+      label: What would you like to do?
+      description: Describe the use case and expected result without personal data.
+    validations:
+      required: true
