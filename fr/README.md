@@ -10,7 +10,11 @@ Galerie de GIF et de WebM sans piste audio pour Stash 0.32.1.
 
 ## Installation par catalogue
 
-Cette préversion est privée. Suivre le [guide du catalogue Stash-Plugins](https://github.com/NewLouwa/Stash-Plugins/blob/main/fr/README.md) pour servir l’index sur un réseau de confiance. Dans **Paramètres → Plugins → Plugins disponibles**, ajouter la source, installer **Giffy** et actualiser la page. Le plugin fonctionne sans installation supplémentaire.
+Dans **Paramètres → Plugins → Plugins disponibles**, ajouter la [source NewLouwa](https://github.com/NewLouwa/Stash-Plugins/blob/main/fr/README.md) avec cette URL, installer **Giffy** puis actualiser la page.
+
+```text
+https://newlouwa.github.io/Stash-Plugins/index.yml
+```
 
 ## Installation manuelle
 

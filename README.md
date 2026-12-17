@@ -10,7 +10,11 @@ Giffy adds a **GIFs** category for GIF images and WebM videos without an audio t
 
 ## Install from the catalog
 
-This preview is private. Follow the [Stash-Plugins setup guide](https://github.com/NewLouwa/Stash-Plugins#install) to serve the index on a trusted network. In **Settings → Plugins → Available Plugins**, add the source, install **Giffy**, then reload the browser. No external runtime is needed by the plugin.
+In **Settings → Plugins → Available Plugins**, add the [NewLouwa source](https://github.com/NewLouwa/Stash-Plugins#install) using this URL, install **Giffy** and refresh the browser.
+
+```text
+https://newlouwa.github.io/Stash-Plugins/index.yml
+```
 
 ## Manual installation
 

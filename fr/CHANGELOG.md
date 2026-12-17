@@ -2,7 +2,7 @@
 
 [English](../CHANGELOG.md)
 
-## 1.0.0-rc.2 · Préversion privée
+## 1.0.0-rc.2 · Préversion
 
 - Ajout de la licence MIT et du lien vers le dépôt dans le paquet.
 

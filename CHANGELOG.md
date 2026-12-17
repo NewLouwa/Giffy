@@ -2,7 +2,7 @@
 
 [Français](fr/CHANGELOG.md)
 
-## 1.0.0-rc.2 · Private preview
+## 1.0.0-rc.2 · Pre-release
 
 - Include the MIT license and repository URL in the installable archive.
 
