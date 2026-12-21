@@ -6,21 +6,29 @@ Galerie de GIF et de WebM sans piste audio pour Stash 0.32.1.
 
 [Historique](CHANGELOG.md) · [Sécurité](SECURITY.md) · [Contribuer](CONTRIBUTING.md) · [Licence MIT](../LICENSE)
 
-![Galerie Giffy sur une bibliothèque synthétique](../assets/gallery.png)
+![Galerie Giffy sur une bibliothèque synthétique](../assets/gallery-fr.png)
 
-## Installation par catalogue
+*Les médias synthétiques sont floutés uniquement pour la démonstration.*
 
-Dans **Paramètres → Plugins → Plugins disponibles**, ajouter la [source NewLouwa](https://github.com/NewLouwa/Stash-Plugins/blob/main/fr/README.md) avec cette URL, installer **Giffy** puis actualiser la page.
+## Installation et mise à jour
 
-```text
-https://newlouwa.github.io/Stash-Plugins/index.yml
-```
+1. Dans **Paramètres → Plugins → Plugins disponibles**, ajoute une seule fois la source **NewLouwa** avec le chemin local `newlouwa`. Si elle existe déjà, passe directement à l’étape 2.
 
-## Installation manuelle
+   ```text
+   https://newlouwa.github.io/Stash-Plugins/index.yml
+   ```
 
-1. Copier giffy.yml, split.js et split.css dans un sous-dossier giffy du dossier plugins de Stash.
-2. Recharger les plugins depuis les paramètres, puis actualiser le navigateur.
-3. Dans le menu des catégories, ouvrir GIFs (icône GIF encadrée) ou accéder à /plugins/giffy. Le plugin Giffy intègre son icône SVG aux couleurs du thème Stash.
+2. Sélectionne **Giffy**, clique sur **Installer**, puis actualise le navigateur et ouvre **GIFs**.
+3. Dans **Plugins installés**, clique sur **Rechercher les mises à jour**, coche **Giffy**, clique sur **Mettre à jour** et actualise la page.
+
+Giffy fonctionne sans dépendance supplémentaire. Pour passer au français, choisis **Language → Français**.
+
+<details>
+<summary>Installation manuelle de secours</summary>
+
+Télécharge le [ZIP de Giffy 1.0.0-rc.2](https://newlouwa.github.io/Stash-Plugins/packages/giffy-1.0.0-rc.2.zip) et extrais-le dans le sous-dossier `giffy` du répertoire des plugins de Stash. Recharge les plugins puis actualise la page. Pour passer au catalogue, sauvegarde et retire d’abord la copie manuelle afin d’éviter deux installations.
+
+</details>
 
 ## Langue
 
@@ -56,7 +64,7 @@ Avec le plugin actif, le navigateur ajoute une exclusion aux requêtes JSON Find
 
 Un clic sur un WebM dans GIF ouvre le lecteur de scène. La fiche reste dans la base. Les accès directs par identifiant, les autres opérations GraphQL, les clients externes et les listes déjà en cache ne sont pas filtrés. Recharger la page après installation ou désactivation. L’interception de fetch dépend de la requête native de Stash 0.32.1.
 
-![Diaporama de démonstration](../assets/slideshow.png)
+![Diaporama de démonstration](../assets/slideshow-fr.png)
 
 ## Mise à jour et désinstallation
 

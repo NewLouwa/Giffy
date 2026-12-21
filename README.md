@@ -8,19 +8,27 @@ Giffy adds a **GIFs** category for GIF images and WebM videos without an audio t
 
 ![Giffy showing synthetic animations in Stash](assets/gallery.png)
 
-## Install from the catalog
+*Synthetic media are blurred for this demonstration only.*
 
-In **Settings → Plugins → Available Plugins**, add the [NewLouwa source](https://github.com/NewLouwa/Stash-Plugins#install) using this URL, install **Giffy** and refresh the browser.
+## Install and update
 
-```text
-https://newlouwa.github.io/Stash-Plugins/index.yml
-```
+1. Under **Settings → Plugins → Available Plugins**, add **NewLouwa** once with the local path `newlouwa`. If you already have this source, skip to step 2.
 
-## Manual installation
+   ```text
+   https://newlouwa.github.io/Stash-Plugins/index.yml
+   ```
 
-1. Copy `giffy.yml`, `split.js` and `split.css` into a `giffy` subfolder in the Stash plugins directory.
-2. Reload plugins in Stash settings and refresh the browser.
-3. Open **GIFs** in the category menu or visit `/plugins/giffy`. The plugin includes a theme-aware SVG icon.
+2. Select **Giffy**, click **Install**, refresh the browser and open **GIFs**.
+3. Under **Installed Plugins**, click **Check for updates**, select **Giffy**, click **Update** and refresh the page.
+
+Giffy requires no additional runtime or service.
+
+<details>
+<summary>Manual ZIP fallback</summary>
+
+Download the [Giffy 1.0.0-rc.2 ZIP](https://newlouwa.github.io/Stash-Plugins/packages/giffy-1.0.0-rc.2.zip) and extract it into the `giffy` subfolder of your Stash plugins directory. Reload plugins and refresh the browser. Before switching to the catalog, back up and remove the manual copy to avoid duplicate installations.
+
+</details>
 
 ## Language
 
