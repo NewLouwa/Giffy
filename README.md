@@ -2,13 +2,13 @@
 
 English · [Français](fr/README.md)
 
-Giffy adds a **GIFs** category for GIF images and WebM videos without an audio track. It targets Stash 0.32.1.
+Open **GIFs** to browse GIF images and WebM clips without an audio track. Hover to preview a card or pick several animations to play on repeat. Your files can stay where they are.
 
-[Changelog](CHANGELOG.md) · [Security](SECURITY.md) · [Contributing](CONTRIBUTING.md) · [MIT license](LICENSE)
+[Install](#install-and-update) · [Walkthrough](#loop-three-gifs) · [Settings](#settings) · [Troubleshooting](#troubleshooting)
 
-![Giffy showing synthetic animations in Stash](assets/gallery.png)
+![Three checked cards in the gallery with the Selection (3) button active](assets/gallery.png)
 
-*Synthetic media are blurred for this demonstration only.*
+*Three GIFs selected from twelve GIFs and one WebM. The synthetic previews are blurred only in these screenshots.*
 
 ## Install and update
 
@@ -21,7 +21,7 @@ Giffy adds a **GIFs** category for GIF images and WebM videos without an audio t
 2. Select **Giffy**, click **Install**, refresh the browser and open **GIFs**.
 3. Under **Installed Plugins**, click **Check for updates**, select **Giffy**, click **Update** and refresh the page.
 
-Giffy requires no additional runtime or service.
+Giffy requires no additional runtime or service. English is the default. In **GIFs**, choose **Language → Français** to switch to French. Your browser saves this choice.
 
 <details>
 <summary>Manual ZIP fallback</summary>
@@ -30,25 +30,41 @@ Download the [Giffy 1.0.0-rc.2 ZIP](https://newlouwa.github.io/Stash-Plugins/pac
 
 </details>
 
-## Language
+## Loop three GIFs
 
-Giffy defaults to English. In **GIFs**, choose **Language → Français** to switch immediately. To switch back, choose **Langue → English**. This preference is saved per browser when local storage is available. It does not change Stash or other plugins.
+1. Open **GIFs → Select** and check three cards. You can switch pages without losing your picks.
+2. Click **Selection (3)**. **Play all** would include the other cards too.
+3. In **Settings**, choose **Plays → 2 plays**. Press **F** for fullscreen.
 
-## Gallery
+![Slideshow paused on item two of three with Plays set to 2 plays](assets/slideshow.png)
 
-The gallery shows single-file items. Stash identifies GIFs by codec, including files with a misleading JPG extension. Silent WebM clips appear first. Hover over a card or focus it with the keyboard for 120 ms to preview it.
+*The counter shows your position in the selection. Resume starts advancing through the list again.*
 
-Stash filters and paginates results on the server. Each page shows up to 48 cards. Giffy reuses page IDs and counts from browser storage for up to 24 hours. It does not store original media. The visible page refreshes on opening, when returning to the tab and every 90 seconds. Choose **Refresh** to update it manually.
+## Settings
 
-## Slideshow
+| Goal | Control |
+| --- | --- |
+| Give every card equal time | **Plays → Fixed duration**, 3 to 30 seconds, default 5 |
+| Slow down or speed up an animation | **Speed**, 0.25× to 3× |
+| Change the sequence | **Order → Normal**, **Reverse** or **Shuffle** |
+| Keep small GIFs at their original size | **Display → Original size** |
 
-**Slideshow** starts at the current page in normal order and continues across page boundaries. Playback wraps around after the last item. Use **Slideshow settings** to choose a fixed duration (5 seconds by default, adjustable from 3 to 30 seconds) or a number of plays per item. You can also adjust playback speed, order and display size. Settings persist in this browser.
+**← / →** changes cards. **Space** pauses advancement while the animation keeps playing. **Escape** exits fullscreen or closes the slideshow. This browser remembers your settings. Selections are temporary.
 
-Use the arrow keys to navigate, Space to pause or resume advancement while the animation continues, F for fullscreen and Escape to exit. **Fit to screen** preserves the aspect ratio. **Original size** also prevents upscaling. Automatic playback skips unavailable media.
+## What appears in GIFs
 
-Use **Select** to pick cards across multiple pages or **Add page** to include the entire page. **Selection** plays only those items. Selection order is the default. Reverse starts at the last item and Shuffle randomizes the list. Selections are temporary.
+Stash identifies GIFs by codec even if the filename ends in JPG. Giffy shows single-file items. WebM clips need a video track and no audio track. A silent audio track still keeps a clip in **Scenes**.
 
-GIF playback at custom speeds or with repeat counts requires `ImageDecoder`. Static GIFs and unsupported decoders fall back to native playback at normal speed for the configured duration.
+Giffy filters native browser lists using `FindScenes`. WebM scenes remain accessible by direct link. Other clients, previously cached lists and lookups by ID are unaffected.
+
+## Troubleshooting
+
+| Symptom | What to check |
+| --- | --- |
+| Missing category | Enable Giffy in Installed Plugins, reload the browser and check for duplicate copies. |
+| Recent addition missing | Click **Refresh**. Pages contain up to 48 cards and refresh every 90 seconds while visible. Only IDs and counts are reused for up to 24 hours. |
+| Speed or repeat controls ignored | Static GIFs and browsers without `ImageDecoder` fall back to native playback for a fixed duration. |
+| A WebM still appears in Scenes | Check its tracks and other plugins that change `fetch`. Subpath installs need compatible Stash routing and a same-origin base URL. |
 
 ## GIF folder
 
@@ -56,20 +72,14 @@ This optional setting is local to your browser. Enter the absolute path of an ex
 
 After explicit confirmation, Giffy checks the list again and uses Stash’s `moveFiles` operation. Moving files changes their paths in other applications. If an error occurs, check the destination before retrying. Giffy does not trigger a scan.
 
-## WebM
-
-Giffy filters the browser’s native `FindScenes` JSON requests to `/graphql` before pagination. It excludes single-file scenes with a .webm suffix, a video codec and an empty audio codec. A silent audio track still counts as audio. Multi-file scenes remain visible in Videos.
-
-Clicking a WebM opens its Stash player. The scene remains in the database. Direct ID lookups, other GraphQL operations, external clients and cached lists are unaffected. Reload the page after installing or disabling Giffy. The filter relies on the request format used by Stash 0.32.1.
-
-![Slideshow controls and synthetic media](assets/slideshow.png)
-
-## Updates and removal
+## Uninstall
 
 Use **Settings → Plugins → Installed Plugins** to update or uninstall a catalog installation. For a manual installation, replace or remove only the Giffy plugin folder and reload plugins. Avoid duplicate installations. Refresh the browser to remove the scene filter. Uninstalling does not undo file moves. Browser preferences remain under keys starting with `giffy.v3.`.
 
-If the icon is missing, check that Giffy is enabled and reload the page. If the source appears stale, refresh the index and check the server cache. Subpath installations need a same-origin base URL and compatible Stash routing. Other plugins that change fetch or FindScenes may affect the video filter.
+## Compatibility and verification
 
-## Tests
+Tested on **Stash 0.32.1** in Docker with Chromium. The package manager installed 0.4.1, upgraded to 1.0.0-rc.2 and uninstalled Giffy using an isolated copy of the catalog. The UI check covered both languages, selection and slideshow settings. Other Stash versions and native mobile browsers remain unverified.
 
-Run `node --test test.cjs` with Node.js 22 or later. The tests use synthetic files and mocked network responses without contacting a server.
+For development tests only, run `node --test test.cjs` with Node.js 22 or later.
+
+[Changelog](CHANGELOG.md) · [Security](SECURITY.md) · [Contributing](CONTRIBUTING.md) · [MIT license](LICENSE)
