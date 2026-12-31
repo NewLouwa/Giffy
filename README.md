@@ -26,7 +26,7 @@ Giffy requires no additional runtime or service. English is the default. In **GI
 <details>
 <summary>Manual ZIP fallback</summary>
 
-Download the [Giffy 1.0.0-rc.2 ZIP](https://newlouwa.github.io/Stash-Plugins/packages/giffy-1.0.0-rc.2.zip) and extract it into the `giffy` subfolder of your Stash plugins directory. Reload plugins and refresh the browser. Before switching to the catalog, back up and remove the manual copy to avoid duplicate installations.
+Download the [Giffy 1.0.0-rc.3 ZIP](https://github.com/NewLouwa/Giffy/releases/download/v1.0.0-rc.3/giffy-1.0.0-rc.3.zip) and extract it into the `giffy` subfolder of your Stash plugins directory. Reload plugins and refresh the browser. Before switching to the catalog, back up and remove the manual copy to avoid duplicate installations.
 
 </details>
 
@@ -77,6 +77,8 @@ After explicit confirmation, Giffy checks the list again and uses Stash’s `mov
 Use **Settings → Plugins → Installed Plugins** to update or uninstall a catalog installation. For a manual installation, replace or remove only the Giffy plugin folder and reload plugins. Avoid duplicate installations. Refresh the browser to remove the scene filter. Uninstalling does not undo file moves. Browser preferences remain under keys starting with `giffy.v3.`.
 
 ## Compatibility and verification
+
+Version 1.0.0-rc.3 was tested on Stash 0.32.1 in Edge on Windows at widths of 390 and 1,600 pixels, with and without Ember 0.9.1.
 
 Tested on **Stash 0.32.1** in Docker with Chromium. The package manager installed 0.4.1, upgraded to 1.0.0-rc.2 and uninstalled Giffy using an isolated copy of the catalog. The UI check covered both languages, selection and slideshow settings. Other Stash versions and native mobile browsers remain unverified.
 

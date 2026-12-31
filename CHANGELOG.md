@@ -2,6 +2,11 @@
 
 [Français](fr/CHANGELOG.md)
 
+## 1.0.0-rc.3 · Pre-release
+
+- Enlarge the GIFs icon in the native navigation grid on small screens.
+- Match selection highlights and slideshow controls to Ember while keeping the default colors without Ember.
+
 ## 1.0.0-rc.2 · Pre-release
 
 - Include the MIT license and repository URL in the installable archive.

@@ -26,7 +26,7 @@ Giffy fonctionne sans dépendance supplémentaire. L’interface démarre en ang
 <details>
 <summary>Installation manuelle de secours</summary>
 
-Télécharge le [ZIP de Giffy 1.0.0-rc.2](https://newlouwa.github.io/Stash-Plugins/packages/giffy-1.0.0-rc.2.zip) et extrais-le dans le sous-dossier `giffy` du répertoire des plugins de Stash. Recharge les plugins puis actualise la page. Pour passer au catalogue, sauvegarde et retire d’abord la copie manuelle afin d’éviter deux installations.
+Télécharge le [ZIP de Giffy 1.0.0-rc.3](https://github.com/NewLouwa/Giffy/releases/download/v1.0.0-rc.3/giffy-1.0.0-rc.3.zip) et extrais-le dans le sous-dossier `giffy` du répertoire des plugins de Stash. Recharge les plugins puis actualise la page. Pour passer au catalogue, sauvegarde et retire d’abord la copie manuelle afin d’éviter deux installations.
 
 </details>
 
@@ -77,6 +77,8 @@ Après confirmation explicite, le plugin recalcule la liste puis demande le dép
 Utiliser **Paramètres → Plugins → Plugins installés** pour mettre à jour ou supprimer une installation par catalogue. Pour une installation manuelle, remplacer ou retirer uniquement le dossier du plugin Giffy puis recharger les plugins. Éviter les installations en double. Actualiser la page pour retirer le filtre vidéo. Les déplacements effectués ne sont pas annulés et les préférences du navigateur restent sous les clés commençant par `giffy.v3.`.
 
 ## Compatibilité et vérifications
+
+La préversion 1.0.0-rc.3 a été testée sur Stash 0.32.1 sous Windows dans Edge, avec et sans Ember 0.9.1, à 390 et 1 600 pixels de large.
 
 Testé sur **Stash 0.32.1** dans Docker avec Chromium. L’installation de 0.4.1, la mise à jour vers 1.0.0-rc.2 et la suppression ont utilisé le gestionnaire de paquets avec une copie isolée du catalogue. Le test d’interface couvre les deux langues, la sélection et les réglages du diaporama. Les autres versions de Stash et les navigateurs mobiles natifs restent à vérifier.
 

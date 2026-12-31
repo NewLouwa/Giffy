@@ -2,6 +2,11 @@
 
 [English](../CHANGELOG.md)
 
+## 1.0.0-rc.3 · Préversion
+
+- Agrandissement de l’icône GIFs dans la grille de navigation native sur petit écran.
+- Adaptation des cartes sélectionnées et de la barre du diaporama aux couleurs d’Ember. Giffy conserve ses couleurs habituelles sans Ember.
+
 ## 1.0.0-rc.2 · Préversion
 
 - Ajout de la licence MIT et du lien vers le dépôt dans le paquet.
